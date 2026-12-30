@@ -6,7 +6,7 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/charmbracelet/huh"
+	"charm.land/huh/v2"
 )
 
 func validateRequired(input string) func(string) error {
